@@ -1,0 +1,162 @@
+[
+  {
+    "Name": "Smartphone 1",
+    "Description": "test",
+    "Price": 5000,
+    "Stock": 10,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Laptop 2",
+    "Description": "Electronic item",
+    "Price": 15000,
+    "Stock": 5,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Headphones 3",
+    "Description": "Electronic item",
+    "Price": 1200,
+    "Stock": 20,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Smartwatch 4",
+    "Description": "Electronic item",
+    "Price": 2000,
+    "Stock": 15,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Tablet 5",
+    "Description": "Electronic item",
+    "Price": 4000,
+    "Stock": 8,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Camera 6",
+    "Description": "Electronic item",
+    "Price": 6000,
+    "Stock": 7,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Keyboard 7",
+    "Description": "Electronic item",
+    "Price": 900,
+    "Stock": 30,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Mouse 8",
+    "Description": "Electronic item",
+    "Price": 400,
+    "Stock": 40,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Monitor 9",
+    "Description": "Electronic item",
+    "Price": 3000,
+    "Stock": 12,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Printer 10",
+    "Description": "Electronic item",
+    "Price": 3500,
+    "Stock": 6,
+    "CategoryId": 1,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "T-Shirt 1",
+    "Description": "Clothing item",
+    "Price": 200,
+    "Stock": 50,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Jeans 2",
+    "Description": "Clothing item",
+    "Price": 500,
+    "Stock": 40,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Jacket 3",
+    "Description": "Clothing item",
+    "Price": 1200,
+    "Stock": 15,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Shirt 4",
+    "Description": "Clothing item",
+    "Price": 400,
+    "Stock": 25,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Sweater 5",
+    "Description": "Clothing item",
+    "Price": 600,
+    "Stock": 20,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Shorts 6",
+    "Description": "Clothing item",
+    "Price": 300,
+    "Stock": 30,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Skirt 7",
+    "Description": "Clothing item",
+    "Price": 350,
+    "Stock": 18,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Dress 8",
+    "Description": "Clothing item",
+    "Price": 800,
+    "Stock": 10,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Shoes 9",
+    "Description": "Clothing item",
+    "Price": 700,
+    "Stock": 15,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  },
+  {
+    "Name": "Hat 10",
+    "Description": "Clothing item",
+    "Price": 150,
+    "Stock": 40,
+    "CategoryId": 2,
+    "ImageUrl": "Images\\Product\\ef28caf7-5f28-4f62-8c43-17479fc28b51.jpeg"
+  }
+]
